@@ -1,0 +1,18 @@
+@main {
+  x: int = const 1;
+  y: int = const 2;
+  br x .L1 .L2;
+
+.L1:
+  x: int = const 3;
+  jmp .L3;
+
+.L2:
+  x: int = const 4;
+  jmp .L3;
+
+.L3:
+  z: int = add x y;
+  print z;
+}
+

@@ -1,0 +1,13 @@
+@main {
+  a: int = const 1;
+  b: int = const 2;
+  c: int = add a b;
+  d: int = mul c b;
+  e: int = add a b;
+  print e;
+
+  a: int = const 5;
+  f: int = add a b;
+  print f;
+}
+
